@@ -1,0 +1,17 @@
+{
+  "root": {
+    "mod": {
+      "core": ["assets.py", "save.py", "music.py", "controls.py", "updates.py"],
+      "etc": ["etcils.py", "screenshot.py"],
+      "stage": ["example.py"]
+    },
+    "assets": {
+      "images": {
+        "glob": ["windicon.png"]
+      },
+      "audio": [],
+      "fonts": []
+    },
+    "logs": ["errors.txt"]
+  }
+}
